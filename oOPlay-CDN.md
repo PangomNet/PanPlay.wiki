@@ -33,9 +33,9 @@ Führt also zu folgendem Link:
 
 | **Version** 	| **Beispielstream**                   	| **Genutzte Erweiterung** 	| **Link** 	|
 |-------------	|--------------------------------------	|--------------------------	|----------	|
-| 0.0.0.2     	| 📻 laut.fm/simulator1                 	| laut                     	| [Anhören](oop.ownonline.eu/play/0-0-0-2/?lfmstream=simulator1)     	|
-| 0.0.1.0     	| 📻 laut.fm/simliveradio                               	| laut                     	| [Anhören](oop.ownonline.eu/play/0-0-1-0/?lfmstream=simliveradio)     	|
+| 0.0.0.2     	| 📻 laut.fm/simulator1                 	| laut                     	| [Anhören](https://oop.ownonline.eu/play/0-0-0-2/?lfmstream=simulator1)     	|
+| 0.0.1.0     	| 📻 laut.fm/simliveradio                               	| laut                     	| [Anhören](https://oop.ownonline.eu/play/0-0-1-0/?lfmstream=simliveradio)     	|
 | 0.0.1.1     	| 📻 NPO Radio2 (NL) Basic HTML5-Stream 	| baseaduio                	| [Anhören]()     	|
-| 0.0.1.2     	| 📻 laut.fm/radiomoordorf                               	| laut                     	| [Anhören](oop.ownonline.eu/play/0-0-1-2/?lfmstream=radioomoordorf)     	|
-| 0.0.1.3     	| 📻 laut.fm/one                               	| laut                     	| [Anhören](oop.ownonline.eu/play/0-0-1-3/?lfmstream=one)     	|
-| 0.0.1.4     	| 📻 laut.fm/mixgiganten                               	| laut                     	| [Anhören](oop.ownonline.eu/play/0-0-1-4/?lfmstream=mixgiganten)     	|
+| 0.0.1.2     	| 📻 laut.fm/radiomoordorf                               	| laut                     	| [Anhören](https://oop.ownonline.eu/play/0-0-1-2/?lfmstream=radioomoordorf)     	|
+| 0.0.1.3     	| 📻 laut.fm/one                               	| laut                     	| [Anhören](https://oop.ownonline.eu/play/0-0-1-3/?lfmstream=one)     	|
+| 0.0.1.4     	| 📻 laut.fm/mixgiganten                               	| laut                     	| [Anhören](https://oop.ownonline.eu/play/0-0-1-4/?lfmstream=mixgiganten)     	|
