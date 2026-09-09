@@ -1,1 +1,8 @@
-Welcome to the oOPlay wiki!
+# Welcome to the PanPlay wiki
+
+PanPlay is a free HTML5-based audio player with laut.fm integration. Start here:
+
+- [PanPlay CDN](PanPlay-CDN) — using the free, ready-to-use version hosted on play.pangom.net
+- [Self-Hosting](Self-Hosting) — running your own copy on your own server, step by step
+
+More background and the project itself: [play.pangom.net](https://play.pangom.net) · [GitHub repository](https://github.com/PangomNet/PanPlay)
